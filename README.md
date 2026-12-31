@@ -47,7 +47,15 @@ Harcama defteri. Alışveriş fişlerinden aylık harcamayı ve bütçeyi göste
 
 ### 🌱 Üzerinde çalıştığım konular
 
-LLM API entegrasyonu · RAG · AI agent · MCP · Doğal dilden SQL üretimi
+Yapay zekâ uygulamalarını baştan sona geliştirmek için gereken konular:
+
+- **🧠 Model kullanımı:** LLM API entegrasyonu, prompt tasarımı, yapılandırılmış çıktı, model seçimi
+- **📚 Kendi verisiyle çalışma:** RAG, embedding, vektör arama, belge işleme
+- **🤖 Agent geliştirme:** AI agent, tool calling, MCP, iş akışı otomasyonu
+- **🗄️ Veri ve yapay zekâ:** Doğal dilden SQL üretimi, veri analizi, raporlama
+- **👁️ Görsel ve belge okuma:** Fotoğraftan ve PDF'ten veri çıkarma
+- **✅ Kalite ve güvenlik:** Cevap doğrulama, LLM değerlendirme (evals), prompt injection önlemleri, kişisel veri koruma
+- **🚀 Yayına alma:** Docker, CI/CD, maliyet ve hız takibi
 
 ### 🧭 Nasıl çalışıyorum
 
