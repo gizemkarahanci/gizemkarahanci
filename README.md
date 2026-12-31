@@ -23,4 +23,10 @@ Kargo takip paneli. Türkiye haritası, kamerayla barkod okutma, etiket yazdırm
 
 ▶️ [Paneli tarayıcıda dene](https://gizemkarahanci.github.io/MysteryKargo/)
 
+**[MysteryFiş](https://github.com/gizemkarahanci/MysteryFis)**
+
+Harcama defteri. Alışveriş fişinin fotoğrafını yapay zekâ ile okur, aylık harcamayı ve bütçeyi gösterir. C#/.NET, SQL Server ve React ile yazıldı, örnek fişler uydurma.
+
+▶️ [Defteri tarayıcıda dene](https://gizemkarahanci.github.io/MysteryFis/)
+
 **🌱 Şu sıralar:** Yapay zekâ destekli uygulamalar üzerine çalışıyorum.
