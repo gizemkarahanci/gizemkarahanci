@@ -47,8 +47,6 @@ Harcama defteri. Alışveriş fişlerinden aylık harcamayı ve bütçeyi göste
 
 ### 🌱 Üzerinde çalıştığım konular
 
-Yapay zekâ uygulamalarını baştan sona geliştirmek için gereken konular:
-
 - **🧠 Model kullanımı:** LLM API entegrasyonu, prompt tasarımı, yapılandırılmış çıktı, model seçimi
 - **📚 Kendi verisiyle çalışma:** RAG, embedding, vektör arama, belge işleme
 - **🤖 Agent geliştirme:** AI agent, tool calling, MCP, iş akışı otomasyonu
